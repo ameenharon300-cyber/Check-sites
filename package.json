@@ -1,0 +1,23 @@
+{
+  "name": "telegram-vulnerability-bot",
+  "version": "1.0.0",
+  "description": "بوت تليجرام متقدم لفحص ثغرات المواقع",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.15.3",
+    "axios": "^1.5.0",
+    "cheerio": "^1.0.0-rc.12",
+    "node-cron": "^3.0.2",
+    "moment": "^2.29.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["security", "vulnerability", "telegram-bot"],
+  "author": "امين مان 54",
+  "license": "MIT"
+}

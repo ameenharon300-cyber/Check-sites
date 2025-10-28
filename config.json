@@ -1,0 +1,7 @@
+{
+    "BOT_TOKEN": "8020165788:AAHyM7nKtS9eovxiPkHh0SP84eXnyrBLmus",
+    "ADMIN_IDS": ["6565594143"],
+    "MAX_SCANS_PER_HOUR": 10,
+    "ALLOWED_DOMAINS": ["*"],
+    "SCAN_TIMEOUT": 30000
+}
